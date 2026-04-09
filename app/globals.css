@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  
+  --color-gold-50: #fbf8eb;
+  --color-gold-100: #f4ecce;
+  --color-gold-200: #e9d99d;
+  --color-gold-300: #dbbf64;
+  --color-gold-400: #d1a841;
+  --color-gold-500: #c5912d;
+  --color-gold-600: #aa7324;
+  --color-gold-700: #885620;
+  --color-gold-800: #714620;
+  --color-gold-900: #613c1f;
+  --color-gold-950: #381f0f;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white;
+  }
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F9E29C 50%, #B8860B 100%);
+}
+
+.gold-text-gradient {
+  @apply bg-clip-text text-transparent;
+  background-image: linear-gradient(135deg, #D4AF37 0%, #F9E29C 50%, #B8860B 100%);
+}
